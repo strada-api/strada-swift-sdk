@@ -1,0 +1,35 @@
+Strada SDK License
+
+Copyright (c) 2026 Strada API, Inc. All rights reserved.
+
+This license applies to the Strada software development kit it is
+distributed with (the "SDK"). "Strada" means Strada API, Inc. "You" means
+the Strada customer using the SDK.
+
+By downloading, installing, copying, or using the SDK, you agree to this
+license. It gives you only the rights stated below; Strada reserves all
+other rights in the SDK. This license supersedes every other term or
+understanding about the SDK, except the Agreement defined below.
+
+Strada grants you a limited, non-exclusive, non-transferable, revocable
+license to use, copy, and distribute the SDK, only as part of your
+applications and only in connection with Strada's services. You may not
+modify the SDK, create derivative works of it, sell or sublicense it, or
+use it for any other purpose. This license ends automatically if you
+breach it or stop being a Strada customer.
+
+Your use of the SDK is also governed by your written agreement with
+Strada or, if you have none, by Strada's Terms of Service at
+https://www.getstrada.com/legal/terms-of-service (in either case, the
+"Agreement"). If the Agreement conflicts with this license, the Agreement
+controls.
+
+Strada may update this license. The license included with the latest
+release of the SDK applies to every release of the SDK, including earlier
+releases you continue to use.
+
+THE SDK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW,
+STRADA WILL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM THE SDK OR ITS USE.
